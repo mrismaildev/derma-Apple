@@ -2,6 +2,8 @@ import React from 'react'
 import Banner from '../layouts/Banner'
 import Categories from '../layouts/Categories'
 import Mainprodu from '../layouts/Mainprodu'
+import Fream from '../layouts/Fream'
+import Newproducts from '../layouts/Newproducts'
 
 
 
@@ -11,6 +13,8 @@ const Home = () => {
       <Banner />
       <Categories />
       <Mainprodu />
+      <Fream />
+      <Newproducts />
       
      
       
